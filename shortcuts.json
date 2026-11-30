@@ -1,0 +1,646 @@
+{
+  "custom": [
+    {
+      "id": "custom0",
+      "name": "Terminal",
+      "keys": [
+        "<Primary>apostrophe"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch kitty",
+      "action": "focus",
+      "argv": [
+        "kitty"
+      ],
+      "match": [
+        "kitty",
+        "net.kovidgoyal.kitty"
+      ]
+    },
+    {
+      "id": "custom1",
+      "name": "VS Code",
+      "keys": [
+        "<Super>semicolon"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch code",
+      "action": "focus",
+      "argv": [
+        "code"
+      ],
+      "match": [
+        "code"
+      ]
+    },
+    {
+      "id": "custom10",
+      "name": "color picker",
+      "keys": [
+        "<Alt><Super>c"
+      ],
+      "original": "/usr/bin/gpick",
+      "action": "command",
+      "argv": [
+        "/usr/bin/gpick"
+      ],
+      "note": "Gpick screen colour sampling may be limited on Wayland."
+    },
+    {
+      "id": "custom11",
+      "name": "chatGPT",
+      "keys": [
+        "<Super>a"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class Chatgpt chatgpt",
+      "action": "focus",
+      "argv": [
+        "chatgpt"
+      ],
+      "match": [
+        "Chatgpt",
+        "chatgpt",
+        "com.openai.chatgpt"
+      ]
+    },
+    {
+      "id": "custom12",
+      "name": "copyq",
+      "keys": [
+        "<Super>v"
+      ],
+      "action": "focus",
+      "argv": [
+        "/usr/bin/env",
+        "YDOTOOL_SOCKET=/run/ydotool/ydotool.sock",
+        "/usr/bin/copyq",
+        "--start-server",
+        "show"
+      ],
+      "match": [
+        "com.github.hluk.copyq"
+      ]
+    },
+    {
+      "id": "custom13",
+      "name": "Emote",
+      "keys": [
+        "<Super>period"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class emote  flatpak run com.tomjwatson.Emote",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "com.tomjwatson.Emote"
+      ],
+      "match": [
+        "emote",
+        "com.tomjwatson.Emote"
+      ]
+    },
+    {
+      "id": "custom14",
+      "name": "play/pause",
+      "keys": [
+        "AudioPlay"
+      ],
+      "original": "/usr/bin/playerctl play-pause",
+      "action": "command",
+      "argv": [
+        "/usr/bin/playerctl",
+        "play-pause"
+      ]
+    },
+    {
+      "id": "custom15",
+      "name": "documentation",
+      "keys": [
+        "<Primary>F1"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch zeal",
+      "action": "focus",
+      "argv": [
+        "zeal"
+      ],
+      "match": [
+        "zeal"
+      ]
+    },
+    {
+      "id": "custom16",
+      "name": "Brave",
+      "keys": [
+        "<Super>b"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class brave-browser flatpak run com.brave.Browser",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "com.brave.Browser"
+      ],
+      "match": [
+        "brave-browser",
+        "Brave-browser",
+        "com.brave.Browser"
+      ]
+    },
+    {
+      "id": "custom17",
+      "name": "neovide",
+      "keys": [
+        "<Alt>semicolon"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch neovide",
+      "action": "focus",
+      "argv": [
+        "neovide"
+      ],
+      "match": [
+        "neovide"
+      ]
+    },
+    {
+      "id": "custom18",
+      "name": "Firefox",
+      "keys": [],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch firefox",
+      "action": "focus",
+      "argv": [
+        "firefox"
+      ],
+      "match": [
+        "firefox"
+      ]
+    },
+    {
+      "id": "custom19",
+      "name": "Search select text (Firefox)",
+      "keys": [],
+      "original": "sh -c 'firefox --new-tab https://duckduckgo.com/?q=\"$(xsel)\"'",
+      "action": "command",
+      "argv": [
+        "sh",
+        "-c",
+        "firefox --new-tab https://duckduckgo.com/?q=\"$(xsel)\""
+      ]
+    },
+    {
+      "id": "custom2",
+      "name": "vim",
+      "keys": [
+        "<Primary>semicolon"
+      ],
+      "original": "focus_or_launch gvim",
+      "action": "focus",
+      "argv": [
+        "gvim2"
+      ],
+      "match": [
+        "gvim",
+        "vim",
+        "org.vim.Vim"
+      ]
+    },
+    {
+      "id": "custom20",
+      "name": "search selected text",
+      "keys": [],
+      "original": "/home/praful/data/scripts/linux/search-text.sh",
+      "action": "command",
+      "argv": [
+        "/home/praful/data/scripts/linux/search-text.sh"
+      ]
+    },
+    {
+      "id": "custom21",
+      "name": "Mission centre",
+      "keys": [
+        "<Primary><Shift><Alt>Escape"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class missioncenter flatpak run io.missioncenter.MissionCenter",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "io.missioncenter.MissionCenter"
+      ],
+      "match": [
+        "missioncenter",
+        "io.missioncenter.MissionCenter"
+      ]
+    },
+    {
+      "id": "custom22",
+      "name": "Screenshot",
+      "keys": [
+        "<Super>c"
+      ],
+      "original": "/usr/bin/flameshot gui",
+      "action": "screenshot",
+      "argv": []
+    },
+    {
+      "id": "custom23",
+      "name": "Calculator",
+      "keys": [
+        "Calculator"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class Qalculate-gtk flatpak run io.github.Qalculate",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "io.github.Qalculate"
+      ],
+      "match": [
+        "Qalculate-gtk",
+        "io.github.Qalculate"
+      ]
+    },
+    {
+      "id": "custom24",
+      "name": "Okular",
+      "keys": [
+        "<Alt><Super>o"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class okular flatpak run org.kde.okular",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "org.kde.okular"
+      ],
+      "match": [
+        "okular",
+        "org.kde.okular"
+      ]
+    },
+    {
+      "id": "custom25",
+      "name": "Obsidian",
+      "keys": [
+        "<Super>o"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class md.obsidian.Obsidian flatpak run md.obsidian.Obsidian",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "md.obsidian.Obsidian"
+      ],
+      "match": [
+        "md.obsidian.Obsidian",
+        "obsidian"
+      ]
+    },
+    {
+      "id": "custom26",
+      "name": "Screen OCR",
+      "keys": [
+        "<Primary><Super>o"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class normcap flatpak run com.github.dynobo.normcap",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "com.github.dynobo.normcap"
+      ],
+      "match": [
+        "normcap",
+        "com.github.dynobo.normcap"
+      ]
+    },
+    {
+      "id": "custom3",
+      "name": "Thunderbird",
+      "keys": [
+        "<Super>m"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch --class thunderbird flatpak run org.mozilla.thunderbird",
+      "action": "focus",
+      "argv": [
+        "flatpak",
+        "run",
+        "org.mozilla.thunderbird"
+      ],
+      "match": [
+        "thunderbird",
+        "org.mozilla.Thunderbird",
+        "org.mozilla.thunderbird"
+      ]
+    },
+    {
+      "id": "custom4",
+      "name": "search selected text (Brave)",
+      "keys": [
+        "<Super>g"
+      ],
+      "original": "sh -c '/var/lib/flatpak/exports/bin/com.brave.Browser --new-tab https://duckduckgo.com/?q=\"$(xsel)\"'",
+      "action": "search",
+      "argv": []
+    },
+    {
+      "id": "custom5",
+      "name": "whatsapp",
+      "keys": [
+        "<Super>j"
+      ],
+      "original": "focus_or_launch --class WebApp-WhatsApp4426 gtk-launch webapp-WhatsApp4426",
+      "action": "focus",
+      "argv": [
+        "gtk-launch",
+        "com.brave.Browser.flextop.brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop"
+      ],
+      "match": [
+        "crx_hnpfjngllnobngcgfapefoaidbinmjnm",
+        "brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default",
+        "com.brave.Browser.flextop.brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop"
+      ],
+      "note": "Creates a Brave WhatsApp app window; sign in again. No Mint browser profile is copied."
+    },
+    {
+      "id": "custom6",
+      "name": "system monitor",
+      "keys": [
+        "<Primary><Shift>Escape"
+      ],
+      "original": "/home/praful/data/scripts/linux/focus_or_launch gnome-system-monitor",
+      "action": "focus",
+      "argv": [
+        "gnome-system-monitor"
+      ],
+      "match": [
+        "gnome-system-monitor"
+      ]
+    },
+    {
+      "id": "custom7",
+      "name": "albert",
+      "keys": [],
+      "original": "albert toggle",
+      "action": "command",
+      "argv": [
+        "albert",
+        "toggle"
+      ]
+    },
+    {
+      "id": "custom8",
+      "name": "Toggle trackpad",
+      "keys": [
+        "F12"
+      ],
+      "original": "/home/praful/data/scripts/linux/toggle-trackpad.sh",
+      "action": "touchpad",
+      "argv": []
+    },
+    {
+      "id": "custom9",
+      "name": "suspend PC",
+      "keys": [],
+      "original": "kitty /home/praful/data/scripts/linux/suspend-linux.sh",
+      "action": "command",
+      "argv": [
+        "kitty",
+        "/home/praful/data/scripts/linux/suspend-linux.sh"
+      ],
+      "note": "Disabled: original backs up to your NAS, USB drive and OneDrive before suspending. Not suitable for a test VM."
+    },
+    {
+      "id": "center",
+      "name": "Centre window",
+      "keys": [
+        "<Super>0"
+      ],
+      "action": "center",
+      "original": "Cinnamon move-to-center"
+    }
+  ],
+  "wm": {
+    "activate-window-menu": [
+      "<Alt>space"
+    ],
+    "begin-move": [
+      "<Alt>F7"
+    ],
+    "begin-resize": [
+      "<Alt>F8"
+    ],
+    "close": [
+      "<Alt>F4"
+    ],
+    "decrease-opacity": [],
+    "increase-opacity": [],
+    "lower": [],
+    "maximize": [],
+    "maximize-horizontally": [],
+    "maximize-vertically": [],
+    "minimize": [],
+    "move-to-center": [
+      "<Super>0"
+    ],
+    "move-to-corner-ne": [],
+    "move-to-corner-nw": [],
+    "move-to-corner-se": [],
+    "move-to-corner-sw": [],
+    "move-to-monitor-down": [
+      "<Super><Shift>Down"
+    ],
+    "move-to-monitor-left": [
+      "<Super><Shift>Left"
+    ],
+    "move-to-monitor-right": [
+      "<Super><Shift>Right"
+    ],
+    "move-to-monitor-up": [
+      "<Super><Shift>Up"
+    ],
+    "move-to-side-e": [],
+    "move-to-side-n": [],
+    "move-to-side-s": [],
+    "move-to-side-w": [],
+    "move-to-workspace-1": [
+      "<Alt><Super>1"
+    ],
+    "move-to-workspace-10": [],
+    "move-to-workspace-11": [],
+    "move-to-workspace-12": [],
+    "move-to-workspace-2": [
+      "<Alt><Super>2"
+    ],
+    "move-to-workspace-3": [
+      "<Alt><Super>3"
+    ],
+    "move-to-workspace-4": [
+      "<Alt><Super>4"
+    ],
+    "move-to-workspace-5": [
+      "<Alt><Super>5"
+    ],
+    "move-to-workspace-6": [
+      "<Alt><Super>6"
+    ],
+    "move-to-workspace-7": [],
+    "move-to-workspace-8": [],
+    "move-to-workspace-9": [],
+    "move-to-workspace-down": [
+      "<Control><Shift><Alt>Down"
+    ],
+    "move-to-workspace-left": [
+      "<Control><Shift><Alt>Left"
+    ],
+    "move-to-workspace-new": [],
+    "move-to-workspace-right": [
+      "<Control><Shift><Alt>Right"
+    ],
+    "move-to-workspace-up": [
+      "<Control><Shift><Alt>Up"
+    ],
+    "panel-run-dialog": [
+      "<Alt>F2"
+    ],
+    "push-snap-down": [],
+    "push-snap-left": [],
+    "push-snap-right": [],
+    "push-snap-up": [],
+    "push-tile-down": [
+      "<Super>Down"
+    ],
+    "push-tile-left": [
+      "<Super>Left"
+    ],
+    "push-tile-right": [
+      "<Super>Right"
+    ],
+    "push-tile-up": [
+      "<Super>Up"
+    ],
+    "raise": [],
+    "raise-or-lower": [],
+    "rotate-monitor": [
+      "XF86RotateWindows"
+    ],
+    "set-spew-mark": [],
+    "show-desktop": [
+      "<Super>d"
+    ],
+    "switch-group": [
+      "<Alt>Above_Tab"
+    ],
+    "switch-group-backward": [
+      "<Shift><Alt>Above_Tab"
+    ],
+    "switch-input-source": [
+      "<Super>space",
+      "XF86Keyboard"
+    ],
+    "switch-input-source-0": [],
+    "switch-input-source-1": [],
+    "switch-input-source-2": [],
+    "switch-input-source-3": [],
+    "switch-input-source-backward": [
+      "<Shift><Super>space",
+      "<Shift>XF86Keyboard"
+    ],
+    "switch-monitor": [
+      "XF86Display"
+    ],
+    "switch-panels": [
+      "<Control><Alt>Tab",
+      "<Alt><Super>Tab"
+    ],
+    "switch-panels-backward": [
+      "<Shift><Control><Alt>Tab"
+    ],
+    "switch-to-workspace-1": [
+      "<Super>F1"
+    ],
+    "switch-to-workspace-10": [],
+    "switch-to-workspace-11": [],
+    "switch-to-workspace-12": [],
+    "switch-to-workspace-2": [
+      "<Super>F2"
+    ],
+    "switch-to-workspace-3": [
+      "<Super>F3"
+    ],
+    "switch-to-workspace-4": [
+      "<Super>F4"
+    ],
+    "switch-to-workspace-5": [
+      "<Super>F5"
+    ],
+    "switch-to-workspace-6": [
+      "<Super>F6"
+    ],
+    "switch-to-workspace-7": [],
+    "switch-to-workspace-8": [],
+    "switch-to-workspace-9": [],
+    "switch-to-workspace-down": [
+      "<Control><Alt>Down"
+    ],
+    "switch-to-workspace-left": [
+      "<Control><Alt>Left",
+      "<Super>h"
+    ],
+    "switch-to-workspace-right": [
+      "<Control><Alt>Right",
+      "<Super>l"
+    ],
+    "switch-to-workspace-up": [
+      "<Control><Alt>Up",
+      "<Alt>F1",
+      "<Super>Tab"
+    ],
+    "switch-windows": [
+      "<Alt>Tab"
+    ],
+    "switch-windows-backward": [
+      "<Shift><Alt>Tab"
+    ],
+    "tab-popup-cancel": [],
+    "tab-popup-select": [],
+    "toggle-above": [],
+    "toggle-fullscreen": [],
+    "toggle-maximized": [
+      "<Alt>F10"
+    ],
+    "toggle-on-all-workspaces": [],
+    "toggle-recording": [
+      "<Control><Shift><Alt>r"
+    ],
+    "toggle-shaded": [],
+    "unmaximize": [
+      "<Alt>F5"
+    ]
+  },
+  "media": {
+    "area-screenshot": [
+      "<Shift>Print"
+    ],
+    "area-screenshot-clip": [
+      "<Control><Shift>Print"
+    ],
+    "calculator": [],
+    "logout": [],
+    "pause": [],
+    "play": [],
+    "screensaver": [
+      "<Alt><Super>l",
+      "XF86ScreenSaver"
+    ],
+    "search": [],
+    "shutdown": [
+      "XF86PowerOff"
+    ],
+    "suspend": [
+      "XF86Sleep"
+    ],
+    "terminal": [],
+    "video-rotation-lock": [],
+    "www": [
+      "HomePage"
+    ]
+  }
+}
