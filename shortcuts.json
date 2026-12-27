@@ -68,6 +68,10 @@
         "<Super>v"
       ],
       "action": "command",
+      "sticky": true,
+      "match": [
+        "com.github.hluk.copyq"
+      ],
       "argv": [
         "copyq",
         "toggle"
