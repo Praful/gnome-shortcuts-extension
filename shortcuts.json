@@ -6,7 +6,7 @@
       "keys": [
         "<Primary>apostrophe"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch kitty",
+      "original": "focus_or_launch kitty",
       "action": "focus",
       "argv": [
         "kitty"
@@ -22,7 +22,7 @@
       "keys": [
         "<Super>semicolon"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch code",
+      "original": "focus_or_launch code",
       "action": "focus",
       "argv": [
         "code"
@@ -50,7 +50,7 @@
       "keys": [
         "<Super>a"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class Chatgpt chatgpt",
+      "original": "focus_or_launch --class Chatgpt chatgpt",
       "action": "focus",
       "argv": [
         "chatgpt"
@@ -67,16 +67,10 @@
       "keys": [
         "<Super>v"
       ],
-      "action": "focus",
+      "action": "command",
       "argv": [
-        "/usr/bin/env",
-        "YDOTOOL_SOCKET=/run/ydotool/ydotool.sock",
-        "/usr/bin/copyq",
-        "--start-server",
-        "show"
-      ],
-      "match": [
-        "com.github.hluk.copyq"
+        "copyq",
+        "toggle"
       ]
     },
     {
@@ -85,7 +79,7 @@
       "keys": [
         "<Super>period"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class emote  flatpak run com.tomjwatson.Emote",
+      "original": "focus_or_launch --class emote  flatpak run com.tomjwatson.Emote",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -116,7 +110,7 @@
       "keys": [
         "<Primary>F1"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch zeal",
+      "original": "focus_or_launch zeal",
       "action": "focus",
       "argv": [
         "zeal"
@@ -131,7 +125,7 @@
       "keys": [
         "<Super>b"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class brave-browser flatpak run com.brave.Browser",
+      "original": "focus_or_launch --class brave-browser flatpak run com.brave.Browser",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -150,7 +144,7 @@
       "keys": [
         "<Alt>semicolon"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch neovide",
+      "original": "focus_or_launch neovide",
       "action": "focus",
       "argv": [
         "neovide"
@@ -163,7 +157,7 @@
       "id": "custom18",
       "name": "Firefox",
       "keys": [],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch firefox",
+      "original": "focus_or_launch firefox",
       "action": "focus",
       "argv": [
         "firefox"
@@ -190,7 +184,7 @@
       "keys": [
         "<Primary>semicolon"
       ],
-      "original": "focus_or_launch gvim",
+      "original": "home.fedora gvim",
       "action": "focus",
       "argv": [
         "gvim2"
@@ -217,7 +211,7 @@
       "keys": [
         "<Primary><Shift><Alt>Escape"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class missioncenter flatpak run io.missioncenter.MissionCenter",
+      "original": "focus_or_launch --class missioncenter flatpak run io.missioncenter.MissionCenter",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -245,7 +239,7 @@
       "keys": [
         "Calculator"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class Qalculate-gtk flatpak run io.github.Qalculate",
+      "original": "focus_or_launch --class Qalculate-gtk flatpak run io.github.Qalculate",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -263,7 +257,7 @@
       "keys": [
         "<Alt><Super>o"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class okular flatpak run org.kde.okular",
+      "original": "focus_or_launch --class okular flatpak run org.kde.okular",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -281,7 +275,7 @@
       "keys": [
         "<Super>o"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class md.obsidian.Obsidian flatpak run md.obsidian.Obsidian",
+      "original": "focus_or_launch --class md.obsidian.Obsidian flatpak run md.obsidian.Obsidian",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -299,7 +293,7 @@
       "keys": [
         "<Primary><Super>o"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class normcap flatpak run com.github.dynobo.normcap",
+      "original": "focus_or_launch --class normcap flatpak run com.github.dynobo.normcap",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -317,7 +311,7 @@
       "keys": [
         "<Super>m"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch --class thunderbird flatpak run org.mozilla.thunderbird",
+      "original": "focus_or_launch --class thunderbird flatpak run org.mozilla.thunderbird",
       "action": "focus",
       "argv": [
         "flatpak",
@@ -346,7 +340,7 @@
       "keys": [
         "<Super>j"
       ],
-      "original": "focus_or_launch --class WebApp-WhatsApp4426 gtk-launch webapp-WhatsApp4426",
+      "original": "home.fedora --class WebApp-WhatsApp4426 gtk-launch webapp-WhatsApp4426",
       "action": "focus",
       "argv": [
         "gtk-launch",
@@ -365,7 +359,7 @@
       "keys": [
         "<Primary><Shift>Escape"
       ],
-      "original": "/home/praful/data/scripts/linux/focus_or_launch gnome-system-monitor",
+      "original": "focus_or_launch gnome-system-monitor",
       "action": "focus",
       "argv": [
         "gnome-system-monitor"
