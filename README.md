@@ -17,4 +17,12 @@ Log out and back in, then enable the extension:
 gnome-extensions enable mint-shortcuts@praful.local
 ```
 
+## Updating shortcuts
 
+Edit file `shortcuts.json` to change any application shortcuts.
+
+After editing, relaunch extension:
+
+```
+gnome-extensions disable mint-shortcuts@praful.local && gnome-extensions enable mint-shortcuts@praful.local
+```
